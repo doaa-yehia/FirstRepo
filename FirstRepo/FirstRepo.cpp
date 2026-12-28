@@ -1,4 +1,3 @@
-
 #include <iostream>
 using namespace std;
 int main()
@@ -14,4 +13,9 @@ int main()
 		cout << "Odd number" << endl;
 	}
 	cout << endl;
+
+	int b = 15;
+	cout << "The value of b is: " << b << endl;
+
+
 }
