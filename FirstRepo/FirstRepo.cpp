@@ -3,5 +3,14 @@
 using namespace std;
 int main()
 {
-    cout << "Hello World!\n";
+    //cout << "Hello World!\n";
+	int a = 10;
+	if(a%2==0)
+	{
+		cout << "Even number" << endl;
+	}
+	else
+	{
+		cout << "Odd number" << endl;
+	}
 }
